@@ -1,0 +1,1 @@
+Special mention to [Particle.js](https://vincentgarreau.com/particles.js/) library.
